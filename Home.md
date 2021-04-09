@@ -3,7 +3,7 @@ Welcome to Architect's overflow Exception's Wiki!
 Documentación de Arquitectura propuesta para Gnosoft Académico:
  * [Actas laboratorios](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Actas-de-Laboratorios.md)
  * [Motivadores](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Motivadores.md)
- * [ASR's y Restricciones de negocio](ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/ASRs-Y-Restricciones-de-Negocio.md)
+ * [ASR's y Restricciones de negocio](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/ASRs-Y-Restricciones-de-Negocio.md)
  * [Vistas de Arquitectura](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Vistas-de-Arquitectura.md)
    * [Contexto](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Vistas-de-Arquitectura.md#contexto)
    * [Funcional](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Vistas-de-Arquitectura.md#funcional)
