@@ -11,4 +11,4 @@ Documentación de Arquitectura propuesta para Gnosoft Académico:
    * [Dominio](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Vistas-de-Arquitectura.md#dominio)
 ## Sprint 2
  * [ASR's y Restricciones de negocio](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/ASRs-Y-Restricciones-de-Negocio.md)
- * [Reporte y análisis de las pruebas]()
+ * [Reporte y análisis de las pruebas](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/ReporteAnalisisPruebas.md)
