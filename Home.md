@@ -23,4 +23,4 @@ Documentación de Arquitectura propuesta para Gnosoft Académico:
  * [Vistas de Arquitectura](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Vistas-de-Arquitectura.md)
    * [Despliegue](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Vistas-de-Arquitectura.md#despliegue)
    * [Dominio](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Vistas-de-Arquitectura.md#dominio)
- * [Actas de Trabajo](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Actas-de-Trabajo-Sprint3.md)
+ * [Actas de Trabajo](https://github.com/danr844/TestEDA/blob/main/ISIS2503-202101-S2-ARCHITECTOVERFLOWEXCEPTION.wiki/Actas-de-Trabajo-Sprint4.md)
